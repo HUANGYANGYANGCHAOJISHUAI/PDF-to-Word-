@@ -1,0 +1,6 @@
+node_modules/
+uploads/
+converted/
+*.pyc
+__pycache__/
+.DS_Store

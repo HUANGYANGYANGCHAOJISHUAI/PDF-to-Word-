@@ -1,0 +1,19 @@
+{
+  "name": "pdf-to-word",
+  "version": "1.0.0",
+  "description": "Free online PDF to Word converter — fast, secure, no registration",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "build": "pip3 install pdf2docx",
+    "setup": "pip3 install pdf2docx && npm install"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.2",
+    "uuid": "^11.1.0"
+  }
+}
